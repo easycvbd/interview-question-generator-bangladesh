@@ -1,66 +1,40 @@
-# Interview Question Generator Bangladesh — Easy CV BD | ইন্টারভিউ প্রশ্ন জেনারেটর বাংলাদেশ
+# Interview Question Generator Bangladesh — চাকরির ইন্টারভিউ প্রশ্ন
 
-**Job interview question generator for Bangladesh.** Prepare for viva and job interviews with common interview questions and answer guidance from Easy CV BD. Public demo and guide only; no source code, no copied site code.
+ইন্টারভিউয়ের আগের রাতে ‘কী প্রশ্ন আসতে পারে’ ভেবে দুশ্চিন্তা না করে Easy CV BD-এর **Interview Question Generator** দিয়ে পদের ধরন অনুযায়ী অনুশীলন করুন। ব্যাংক, BCS, গার্মেন্টস, ফার্মা, NGO, IT, শিক্ষকতা, ডিফেন্সসহ **৬৬টি ক্যাটাগরিতে ২১,৩০০-এর বেশি প্রশ্ন** রয়েছে — Fresher ও Experienced আলাদা করে সাজানো।
 
-**বাংলাদেশের জন্য চাকরির ইন্টারভিউ প্রশ্ন জেনারেটর।** Easy CV BD-র সাধারণ ইন্টারভিউ প্রশ্ন ও উত্তর গাইডলাইন দিয়ে ভাইভা ও চাকরির ইন্টারভিউয়ের প্রস্তুতি নিন। শুধু পাবলিক ডেমো ও গাইড; কোনো সোর্স কোড বা কপি করা কোড নেই।
+👉 **[ইন্টারভিউ প্রশ্ন অনুশীলন শুরু করুন](https://easycvbd.com/interview-question-generator/)**
 
-## Live tool / লাইভ টুল
+## যা যা পাবেন
 
-👉 **Use it now / এখনই ব্যবহার করুন: https://easycvbd.com/interview-question-generator/**
+- **ক্যাটাগরি অনুযায়ী প্রশ্ন** — ব্যাংক ভাইভা, সরকারি চাকরি, গার্মেন্টস ও টেক্সটাইল, ফার্মাসিউটিক্যাল, সেলস-মার্কেটিং, ইঞ্জিনিয়ারিং, নার্সিং, শিক্ষকতা, সেনা-পুলিশসহ আরও অনেক ক্ষেত্র
+- **Fresher / Experienced বিভাজন** — অভিজ্ঞতা অনুযায়ী প্রশ্নের ধরন আলাদা, যাতে প্রস্তুতি হয় বাস্তবসম্মত
+- **MCQ Mock Test** — লিখিত পরীক্ষার ধরনে অনুশীলন করে নিজের প্রস্তুতি যাচাই
+- **উত্তর টিপস** — শুধু প্রশ্ন নয়, কীভাবে গুছিয়ে উত্তর দেবেন তার দিকনির্দেশনা
+- **Search সুবিধা** — নিজের পদ বা ক্যাটাগরি খুঁজে সরাসরি সেই প্রশ্নে যাওয়া যায়
 
-Main website / মূল ওয়েবসাইট: https://easycvbd.com/
+## অনুশীলনের নমুনা প্রশ্ন
 
-## Features (English)
+1. Tell me about yourself — নিজের সম্পর্কে সংক্ষেপে বলুন।
+2. এই পদে কেন আবেদন করেছেন?
+3. আপনার সবচেয়ে বড় শক্তি ও দুর্বলতা কী?
+4. চাপের মধ্যে কাজ করার অভিজ্ঞতা বলুন।
+5. পাঁচ বছর পর নিজেকে কোথায় দেখতে চান?
 
-- Common job interview questions for Bangladesh employers
-- Questions for freshers and experienced candidates
-- Viva preparation guidance
-- Practice answers before your interview day
-- Pair with a professional CV from Easy CV BD
-- Works on mobile and computer
+## প্রস্তুতির ধাপ
 
-## ফিচারসমূহ (বাংলা)
+1. আপনার পদের ক্যাটাগরি বেছে নিন।
+2. Fresher বা Experienced অনুযায়ী প্রশ্ন পড়ুন।
+3. উত্তর জোরে বলে অনুশীলন করুন, CV-র তথ্যের সঙ্গে মিলিয়ে নিন।
+4. MCQ mock test দিয়ে লিখিত অংশের প্রস্তুতিও যাচাই করুন।
 
-- বাংলাদেশের নিয়োগকর্তাদের সাধারণ চাকরির ইন্টারভিউ প্রশ্ন
-- ফ্রেশার ও অভিজ্ঞ প্রার্থীদের জন্য প্রশ্ন
-- ভাইভা প্রস্তুতির গাইডলাইন
-- ইন্টারভিউয়ের দিনের আগে উত্তর অনুশীলন করুন
-- Easy CV BD-র প্রফেশনাল সিভির সাথে মিলিয়ে প্রস্তুতি নিন
-- মোবাইল ও কম্পিউটারে চলে
+## সাধারণ প্রশ্ন
 
-## How to use / কীভাবে ব্যবহার করবেন
+**সরকারি চাকরির ভাইভার প্রশ্ন আছে?**
+হ্যাঁ, BCS, ব্যাংক, সেনা, পুলিশ, রেলওয়ে, ফায়ার সার্ভিসসহ সরকারি ক্যাটাগরি আলাদাভাবে রয়েছে।
 
-1. Open the live interview question generator. / লাইভ ইন্টারভিউ প্রশ্ন জেনারেটর খুলুন।
-2. Generate questions for your job type. / আপনার চাকরির ধরন অনুযায়ী প্রশ্ন তৈরি করুন।
-3. Practice your answers out loud. / জোরে বলে উত্তর অনুশীলন করুন।
-4. Review your CV before the interview. / ইন্টারভিউয়ের আগে সিভি রিভিউ করুন।
+**ইন্টারভিউয়ের আগে CV আবার দেখা উচিত?**
+অবশ্যই — [CV Maker](https://easycvbd.com/resume) দিয়ে হালনাগাদ করে নিলে উত্তরগুলো CV-র সঙ্গে সামঞ্জস্যপূর্ণ থাকে।
 
-## Screenshot / স্ক্রিনশট
+---
 
-Screenshot placeholder: live tool is on the page above. No screenshot file or source code is included here.
-
-স্ক্রিনশট প্লেসহোল্ডার: লাইভ টুল উপরের পেজে আছে। এখানে কোনো স্ক্রিনশট ফাইল বা সোর্স কোড নেই।
-
-## Keywords / কিওয়ার্ড
-
-interview question generator bangladesh, job interview questions bd, viva questions bangladesh, interview preparation, ইন্টারভিউ প্রশ্ন বাংলাদেশ, ভাইভা প্রশ্ন, চাকরির ইন্টারভিউ প্রস্তুতি, সাধারণ ইন্টারভিউ প্রশ্ন, easycvbd, easy cv bd
-
-## FAQ (English)
-
-**Who is this for?** Job seekers in Bangladesh preparing for interviews and viva.
-
-**Does it help freshers?** Yes, common fresher interview questions are included in the preparation flow.
-
-**How should I practice?** Generate questions, answer out loud, and align answers with your CV.
-
-**Source code in this repo?** No, demo/SEO guide only.
-
-## সাধারণ প্রশ্ন (বাংলা)
-
-**এটি কাদের জন্য?** বাংলাদেশে ইন্টারভিউ ও ভাইভার প্রস্তুতি নেওয়া চাকরিপ্রার্থীদের জন্য।
-
-**ফ্রেশারদের সাহায্য করবে কি?** হ্যাঁ, প্রস্তুতির ধারায় সাধারণ ফ্রেশার ইন্টারভিউ প্রশ্ন আছে।
-
-**কীভাবে অনুশীলন করবো?** প্রশ্ন তৈরি করুন, জোরে উত্তর বলুন এবং সিভির সাথে মিলিয়ে নিন।
-
-**এই রিপোতে সোর্স কোড আছে কি?** না, শুধু ডেমো/SEO গাইড।
+*Easy CV BD — CV, interview preparation ও career tools: [easycvbd.com](https://easycvbd.com/)*
